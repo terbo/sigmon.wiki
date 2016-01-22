@@ -1,5 +1,11 @@
 Welcome to the sigmon wiki!
 
+Coming soon, the 0.9i update!
+Long awaited ...
+with many obstacles ...
+its time to throw every wireless request my rpi can get into mongodb!
+First I have to compile a linux kernel, give me a few days.
+
 This project is being actively worked on, but I'm not much of a coder, I just type a lot, so
 there may be considerable lapses between releases.
 
