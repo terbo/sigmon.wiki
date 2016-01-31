@@ -18,3 +18,16 @@ Here is an example from 3 simple scripts to capture time, ssid, and signal stren
 <br>
 Scapy regularly delivers multiple packets before pcapy even responds,<br>
 while tshark thinks about it.<br>
+
+And memory usage after running for a bit: (pcapy also loaded logger)<br>
+<br>
+19559 root       37  17 59372 40208 13000 R 18.0  1.9 11:18.71 python wlansniff-scapy.py<br>
+19570 root       37  17 59372 40208 13000 S  0.0  1.9  0:00.00 python wlansniff-scapy.py<br>
+<br>
+19560 root       37  17 19268 16200  8872 R 94.0  0.8 38:44.13 python wlansniff-tshark.py<br>
+19569 root       37  17 88236 58088 33816 R 36.0  2.8 14:04.92 /usr/bin/tshark -l -n -T pdml -i mon0<br>
+19579 root       37  17  7964  7136  6904 S  0.0  0.3  0:08.85 /usr/bin/dumpcap -n -i mon0 -Z none<br>
+<br>
+19635 root        3 -17 14336 11796  8348 S  2.0  0.6  1:45.31 python wlansniff-pcapy.py<br>
+<br>
+19662 root        3 -17 14744 12104  8236 S  2.0  0.6  1:50.48 python wlansniff-pcapy-log.py<br>
