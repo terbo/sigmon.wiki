@@ -1,6 +1,15 @@
 # Protection and defense against wireless tracking
 Turn your wireless off.
 
+Update:
+Here are some observations. older Apple devices broadcast their full PNL; newer devices broadcast less frequently, sometimes with random addresses, but with predictable packet sequences.
+
+Phones with wireless turned on and asleep regularly broadcast at least every 10 minutes.
+After this I'll check how often my s5 scans with wireless turned off, and google location on..
+
+Changing the networks you use isn't very feasible..
+
+-
 Sounds simple, eh? Well, any time you forget to turn it off you are being registered somewhere.
 And as far as I can see, when you are not connected to any wireless networks and are sending
 out broadcasts, you send what could be your entire preferred network list.
