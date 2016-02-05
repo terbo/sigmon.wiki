@@ -1,3 +1,30 @@
+MongoDB ( 3.2.1 ) - 428902 probes, aggregates take .300ms.
+
+<code>
+{
+	"ns" : "sigmon.clients",
+	"count" : 428899,
+	"size" : 54881448,
+	"avgObjSize" : 127,
+	"numExtents" : 9,
+	"storageSize" : 68894720,
+	"lastExtentSize" : 24391680,
+	"paddingFactor" : 1,
+	"paddingFactorNote" : "paddingFactor is unused and unmaintained in 3.0. It remains hard coded to 1.0 for compatibility only.",
+	"userFlags" : 0,
+	"capped" : false,
+	"nindexes" : 1,
+	"totalIndexSize" : 13931904,
+	"indexSizes" : {
+		"_id_" : 13931904
+	},
+	"ok" : 1
+}
+</code>
+<br>
+Because I want to slim down the requirements to the bare minimum, I'll be trying postgres next. Maybe mysql, probably not.<br>
+
+
 PyShark (0.3.6.1/TShark 1.12.1): 112kb code, requires wireshark..<br>
   Pros: Occasionally sees a client or two the others miss<br>
   Cons: Slower (uses CPU?)<br>
