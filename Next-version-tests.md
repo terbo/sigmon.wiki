@@ -24,6 +24,8 @@ MongoDB ( 3.2.1 ) - 428902 probes, aggregates take .300ms.
 <br>
 Because I want to slim down the requirements to the bare minimum, I'll be trying postgres next. Maybe mysql, probably not.<br>
 
+Oh, and the below is totally invalidated, because I'm most likely going to use iwcap.<br>
+<br>
 
 PyShark (0.3.6.1/TShark 1.12.1): 112kb code, requires wireshark..<br>
   Pros: Occasionally sees a client or two the others miss<br>
