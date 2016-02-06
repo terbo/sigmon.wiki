@@ -11,7 +11,7 @@ there may be considerable lapses between releases.
 
 Pages so far: [[Defense/Protection|protection]]
 [[The Database|database]]
-[[Other Software|other]]
+[[Other Software|other software]]
 [[Interface Considerations|interface|]]
 [[Analytics/Possibilities|analytics]]
 [[References|references]]
