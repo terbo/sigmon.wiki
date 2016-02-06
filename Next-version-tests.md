@@ -34,6 +34,15 @@ Any programs on these drones will be either C or shell scripts, with a possibili
 
 Server side will probably be MongoDB for its geographical features.
 
+notes
+SSID: i am drone and heres a key
+AP: open AP AP-Challenge
+SSID: connect AP psk Key+Challenge
+Probe for Drone-Blue
+AP opens: AP-Yellow
+Connect: PSK Green
+
+
 ## Mongo DB
 
 MongoDB ( 3.2.1 ) - ~224k probes, aggregates take .300ms.
