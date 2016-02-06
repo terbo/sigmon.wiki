@@ -9,10 +9,12 @@ The considerations that went into this decision were this:
 
 So I'm thinking through deployment. Here is what I am planning:
 
-* Server adds drones location (lat/long), name, hardware notes
+* Server adds drones name, ap/psk, location (lat/long), hardware notes
 * Drone boots, creates hidden wpa access point, waits for instructions.
-* Server connects to drone AP, generates new WPA/SSH keys onto temporary ram disk
-* Drone disables AP, connects to Server, begins forwarding packets
+* Server connects to drone AP & ssh - perhaps some sort of mesh could be used
+* Server verifies drone system checksum, generates SSL key for REST onto ram disk
+* Drone disables AP, connects to Server via REST, begins forwarding packets
+* Drone also notifies Server of new Drone APs, and will activate an AP to provision
 
 This is done because drones can be stolen; this way, the thief only has
 a fairly generic router with no external storage, posing little security threat.
@@ -20,11 +22,17 @@ Once powered down any encryption keys are lost. I think Brendan O'Conner said,
 'until they come with CO2 to freeze your machines ...' - this design is inspired
 by him.
 
-Additionally I will try and encrypt the OpenWRT installastions; but this may not be worth
+Additionally I may try and encrypt the OpenWRT installations; but this may not be worth
 the trouble (think brick-city) especially since these devices are embedded; anyone
-wanting to get onto them at this point probably has a JTAG in their back pocket, anyway.
+wanting to get onto them at this point probably has a JTAG in their back pocket anyway.
 
-So all these devices should be running is iwcap or something similar, and sshd.
+So all these devices should be running is a modified version of iwcap which will forward
+packets over REST at 1 minute intervals; if a network connection is not available, it will
+compress them onto the ram disk and send when connected.
+
+Any programs on these drones will be either C or shell scripts, with a possibility of node if the port functions.
+
+Server side will probably be MongoDB for its geographical features.
 
 ## Mongo DB
 
