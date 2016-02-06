@@ -1,4 +1,4 @@
-MongoDB ( 3.2.1 ) - 428902 probes, aggregates take .300ms.
+MongoDB ( 3.2.1 ) - ~224k probes, aggregates take .300ms.
 
 <code>
 {
