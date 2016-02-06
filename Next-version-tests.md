@@ -1,3 +1,33 @@
+## Drone setup
+
+Going to be testing $30 TP-Link mini routers with OpenWRT installed.
+The considerations that went into this decision were this:
+
+* Cheap
+* Multiple compatible versions
+* Should be powerful enough to simply capture and forward probe requests
+
+So I'm thinking through deployment. Here is what I am planning:
+
+* Server adds drones location (lat/long), name, hardware notes
+* Drone boots, creates hidden wpa access point, waits for instructions.
+* Server connects to drone AP, generates new WPA/SSH keys onto temporary ram disk
+* Drone disables AP, connects to Server, begins forwarding packets
+
+This is done because drones can be stolen; this way, the thief only has
+a fairly generic router with no external storage, posing little security threat.
+Once powered down any encryption keys are lost. I think Brendan O'Conner said,
+'until they come with CO2 to freeze your machines ...' - this design is inspired
+by him.
+
+Additionally I will try and encrypt the OpenWRT installastions; but this may not be worth
+the trouble (think brick-city) especially since these devices are embedded; anyone
+wanting to get onto them at this point probably has a JTAG in their back pocket, anyway.
+
+So all these devices should be running is iwcap or something similar, and sshd.
+
+## Mongo DB
+
 MongoDB ( 3.2.1 ) - ~224k probes, aggregates take .300ms.
 
 <code>
@@ -27,6 +57,7 @@ Because I want to slim down the requirements to the bare minimum, I'll be trying
 Oh, and the below is totally invalidated, because I'm most likely going to use iwcap.<br>
 <br>
 
+## Python Wireless Captures
 PyShark (0.3.6.1/TShark 1.12.1): 112kb code, requires wireshark..<br>
   Pros: Occasionally sees a client or two the others miss<br>
   Cons: Slower (uses CPU?)<br>
